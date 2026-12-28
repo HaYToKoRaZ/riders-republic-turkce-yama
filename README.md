@@ -52,6 +52,12 @@
 | **Açılış Uyarı Ekranı** (`disclaimer.webm`) | Orijinal tasarımı korunan Türkçe epilepsi ve güvenlik uyarısı ekranı | **1 video** |
 | **Toplam** | **Tam Türkçe deneyim** (gerçek dünya spor/ekipman markaları orijinal hâlinde bırakıldı) | **23.761** |
 
+### Açılış Uyarı Ekranı Önizlemesi (`disclaimer.webm`)
+
+<div align="center">
+  <img src="assets/disclaimer_tr.png" alt="Riders Republic Türkçe Açılış Uyarı Ekranı" width="760" />
+</div>
+
 ---
 
 ## 🚀 Tek Tıkla Kurulum & Kaldırma

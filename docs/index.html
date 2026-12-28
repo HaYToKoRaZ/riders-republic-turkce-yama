@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Riders Republic (v1.34.0) — Türkçe Yama v1.0.0 | HaYTooL</title>
+  <meta name="description" content="Riders Republic v1.34.0 için 50 GB indirme gerektirmeyen, tek dosya, yedekli ve geri alınabilir Türkçe yama (v1.0.0). Yapımcı: HaYTooL." />
+  <style>
+    :root {
+      --bg: #0b0f14;
+      --surface: #131a23;
+      --surface-2: #1a2330;
+      --border: #263242;
+      --text: #eef3f8;
+      --muted: #9eb0c4;
+      --teal: #00d1b2;
+      --orange: #ff6b35;
+      --yellow: #ffd166;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background:
+        radial-gradient(circle at 12% 10%, rgba(0, 209, 178, 0.14), transparent 36%),
+        radial-gradient(circle at 88% 12%, rgba(255, 107, 53, 0.14), transparent 34%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--teal); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1020px; margin: 0 auto; padding: 28px 20px 64px; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 12px; padding-bottom: 24px;
+    }
+    .brand { font-weight: 800; letter-spacing: 0.4px; font-size: 1.05rem; color: var(--text); }
+    .brand span { color: var(--yellow); }
+    nav { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.92rem; }
+    nav a { color: var(--muted); }
+    nav a:hover { color: var(--text); text-decoration: none; }
+
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 0;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    }
+    .hero-body { padding: 36px 32px; display: flex; flex-direction: column; justify-content: center; gap: 16px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; }
+    .badge {
+      font-size: 0.78rem; font-weight: 700; padding: 5px 10px;
+      border-radius: 999px; background: var(--surface-2); border: 1px solid var(--border);
+    }
+    .badge.teal { color: var(--teal); border-color: rgba(0,209,178,.4); }
+    .badge.orange { color: var(--orange); border-color: rgba(255,107,53,.4); }
+    .badge.yellow { color: var(--yellow); border-color: rgba(255,209,102,.4); }
+    h1 { font-size: 2.1rem; line-height: 1.18; letter-spacing: -0.02em; }
+    .lead { color: var(--muted); font-size: 1rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 0.95rem;
+      transition: transform .15s ease, opacity .15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: .94; text-decoration: none; }
+    .btn-primary { background: linear-gradient(135deg, var(--orange), #ff8e3c); color: #111; }
+    .btn-secondary { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
+    .hero-media { position: relative; min-height: 260px; background: #000; }
+    .hero-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    .stats {
+      margin-top: 24px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+    .stat {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 18px 16px; text-align: center;
+    }
+    .stat strong { display: block; font-size: 1.45rem; color: var(--teal); }
+    .stat span { font-size: 0.85rem; color: var(--muted); }
+
+    section { margin-top: 40px; }
+    h2 { font-size: 1.4rem; margin-bottom: 14px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 22px;
+    }
+    .card h3 { font-size: 1.05rem; margin-bottom: 10px; color: var(--yellow); }
+    .card ol, .card ul { padding-left: 18px; color: var(--muted); }
+    .card li { margin-bottom: 6px; }
+    code {
+      background: var(--surface-2); color: var(--text);
+      padding: 2px 6px; border-radius: 6px; font-size: 0.88em;
+    }
+
+    .preview-box {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 16px; text-align: center;
+    }
+    .preview-box img { width: 100%; max-width: 860px; border-radius: 10px; display: block; margin: 0 auto; border: 1px solid var(--border); }
+    .preview-box p { margin-top: 10px; color: var(--muted); font-size: 0.9rem; }
+
+    .links-row { display: flex; flex-wrap: wrap; gap: 10px; }
+    footer {
+      margin-top: 48px; padding-top: 22px; border-top: 1px solid var(--border);
+      text-align: center; color: var(--muted); font-size: 0.88rem;
+    }
+    @media (max-width: 820px) {
+      .hero { grid-template-columns: 1fr; }
+      .stats { grid-template-columns: repeat(2, 1fr); }
+      .grid-2 { grid-template-columns: 1fr; }
+      h1 { font-size: 1.7rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">HaYTooL <span>• Riders Republic TR</span></div>
+      <nav>
+        <a href="#ozellikler">İçerik</a>
+        <a href="#onizleme">Önizleme</a>
+        <a href="#kurulum">Kurulum</a>
+        <a href="https://github.com/HaYToKoRaZ/riders-republic-turkce-yama">GitHub</a>
+        <a href="https://haytokoraz.github.io/">HaYTooL Portal</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <div class="hero-body">
+        <div class="badges">
+          <span class="badge teal">Oyun v1.34.0</span>
+          <span class="badge orange">Yama v1.0.0</span>
+          <span class="badge yellow">Python Gerekmez</span>
+        </div>
+        <h1>Riders Republic<br />Türkçe Yama</h1>
+        <p class="lead">
+          50 GB indirme gerektirmeyen, tek dosya, otomatik yedekli ve tek tıkla geri alınabilir tam Türkçe yama paketi.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://github.com/HaYToKoRaZ/riders-republic-turkce-yama/releases/latest">
+            Setup İndir (~16 MB)
+          </a>
+          <a class="btn btn-secondary" href="https://github.com/HaYToKoRaZ/riders-republic-turkce-yama">
+            GitHub Deposu
+          </a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="assets/cover.jpg" alt="Riders Republic Kapak Görseli" />
+      </div>
+    </div>
+
+    <div class="stats" id="ozellikler">
+      <div class="stat"><strong>23.761</strong><span>Çevrilen Satır</span></div>
+      <div class="stat"><strong>10.097</strong><span>Menü & Arayüz</span></div>
+      <div class="stat"><strong>13.664</strong><span>Altyazı</span></div>
+      <div class="stat"><strong>~1 sn</strong><span>Kurulum Süresi</span></div>
+    </div>
+
+    <section id="onizleme">
+      <h2>Açılış Uyarı Ekranı Önizlemesi</h2>
+      <div class="preview-box">
+        <img src="assets/disclaimer_tr.png" alt="Riders Republic Türkçe Açılış Uyarı Ekranı" />
+        <p>Orijinal tasarımı korunan Türkçe epilepsi ve güvenlik uyarısı ekranı (<code>videos\en\disclaimer.webm</code>).</p>
+      </div>
+    </section>
+
+    <section id="kurulum">
+      <h2>Tek Tıkla Kurulum & Kaldırma</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Kurulum (3 Adım)</h3>
+          <ol>
+            <li>Yukarıdaki butondan <code>RidersRepublic_v1.34.0_TR_Yama_v1.0.0_Setup.exe</code> dosyasını indir.</li>
+            <li>Oyunun kapalı olduğundan emin ol ve Setup dosyasını çalıştır.</li>
+            <li><strong>1</strong> yazıp Enter'a bas — yama yedekli olarak ~1 saniyede kurulur.</li>
+          </ol>
+        </div>
+        <div class="card">
+          <h3>Kaldırma & Güvenlik</h3>
+          <ul>
+            <li>Sorun yaşarsan aynı Setup dosyasını açıp <strong>2</strong> seçerek orijinal İngilizceye dönebilirsin.</li>
+            <li><code>RidersRepublic.exe</code> dosyasına dokunulmaz.</li>
+            <li>Orijinal işaretçiler ve video yedeği <code>_rr_tr_backup\</code> klasöründe saklanır.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Resmi Oyun Linkleri</h2>
+      <div class="card">
+        <div class="links-row">
+          <a class="btn btn-secondary" href="https://www.ubisoft.com/game/riders-republic">Ubisoft Resmi Sayfası</a>
+          <a class="btn btn-secondary" href="https://store.steampowered.com/app/2290180/Riders_Republic/">Steam Mağazası</a>
+          <a class="btn btn-secondary" href="https://store.epicgames.com/p/riders-republic">Epic Games Store</a>
+          <a class="btn btn-secondary" href="https://haytokoraz.github.io/">HaYTooL Portal</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p><strong>Yapımcı:</strong> HaYTooL &nbsp;•&nbsp; <a href="mailto:korazhayto@gmail.com">korazhayto@gmail.com</a></p>
+      <p style="margin-top:6px;">Riders Republic ve ilgili tüm marka/logolar Ubisoft Entertainment'a aittir. Bu proje resmi olmayan bir hayran yerelleştirmesidir.</p>
+    </footer>
+  </div>
+</body>
+</html>
