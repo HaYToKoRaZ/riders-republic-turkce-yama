@@ -1,0 +1,20 @@
+# Ham çeviri verileri ve release ikilileri (GitHub git ağacına yüklenmez!)
+translations/
+release/
+build/
+extracted/
+logs/
+
+# Oyun & geçici dosyalar
+*.forge
+*.data
+*.pck
+*.bin
+*.bak
+*.dec
+*.webm
+*.png
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
