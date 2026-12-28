@@ -25,6 +25,8 @@
 
 </div>
 
+> **⚠️ Önemli Uyarı (Çevrimiçi / Ban Riski):** Bu yama **çevrimiçi (online) modda denenmemiştir ve çevrimiçi oynarken kullanılması kesinlikle tavsiye edilmez.** Oyun arşiv dosyaları (`.forge`) üzerinde değişiklik yapıldığı için **hesap yasaklanması (ban) riski** vardır. Yalnızca çevrimdışı (offline) kullanım içindir; sorumluluk tamamen kullanıcıya aittir.
+
 ---
 
 ## 🎮 Oyun & Yama Bilgileri
